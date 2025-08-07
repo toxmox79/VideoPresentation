@@ -1,0 +1,1 @@
+// React component here (truncated in this placeholder)
